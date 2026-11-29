@@ -310,23 +310,14 @@ https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Uplink (VPN)",Qazsport HD
 https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv2
 
-#EXTINF:-1 group-title="SPORT 🏆",Sport 1 SK HD
-http://193.33.39.108:9001/play/a02f
-
-#EXTINF:-1 group-title="SPORT 🏆",Sport 2 HD
-http://193.33.39.108:9001/play/a024
-
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport HU
-http://193.33.39.108:9008/play/a01d
-
 #EXTINF:-1 group-title="ТЕСТ-04-11",KHL
 http://85.117.61.84/khl/index.m3u8
 
+#EXTINF:-1 group-title="ТЕСТ-04-11",setanta2 🇬🇪
+http://85.117.61.84/setanta2/index.m3u8
+
 #EXTINF:-1 group-title="ТЕСТ-04-11",setanta3
 http://85.117.61.84/setanta3/index.m3u8
-
-#EXTINF:-1 group-title="ТЕСТ-04-11",eurosport1 EN
-http://85.117.37.43/eurosport1/index.m3u8
 
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 1 HD
 http://213.91.179.28:8000/play/a0as
@@ -928,9 +919,6 @@ http://s2.00x00.es/10446/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Eurosport 2 HD" group-title="Спортивные",Eurosport 2 HD
 http://s2.00x00.es/10447/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Eurosport 3 HD" group-title="Спортивные",Eurosport 3 HD
-http://s2.00x00.es/21049/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="Eurosport 4 HD" group-title="Спортивные",Eurosport 4 HD
 http://s2.00x00.es/21050/index.m3u8?token=0C0BB8C458E3
 
@@ -973,9 +961,6 @@ http://s2.00x00.es/10458/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Матч! Футбол 3 HD" group-title="Спортивные",Матч! Футбол 3 HD
 http://s2.00x00.es/10459/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Матч! Футбол 1 FHD" group-title="Спортивные",Матч! Футбол 1 FHD
-http://s2.00x00.es/10462/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="Матч! Футбол 2 FHD" group-title="Спортивные",Матч! Футбол 2 FHD
 http://s2.00x00.es/10463/index.m3u8?token=0C0BB8C458E3
 
@@ -997,20 +982,11 @@ http://s2.00x00.es/10401/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Setanta+ Украина" group-title="Спортивные",Setanta+ Украина
 http://s2.00x00.es/10402/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Setanta Sports Premium" group-title="Спортивные",Setanta Sports Premium
-http://s2.00x00.es/10520/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Setanta Sports 1 HD" group-title="Спортивные",Setanta Sports 1 HD
-http://s2.00x00.es/10502/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="Setanta Sports 2 HD" group-title="Спортивные",Setanta Sports 2 HD
 http://s2.00x00.es/10503/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Setanta Qazaqstan" group-title="Спортивные",Setanta Qazaqstan
 http://s2.00x00.es/10412/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Setanta Sports Moldova" group-title="Спортивные",Setanta Sports Moldova
-http://s2.00x00.es/10504/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Setanta Sports 1 HD UZ" group-title="Спортивные",Setanta Sports 1 HD UZ
 http://s2.00x00.es/20610/index.m3u8?token=0C0BB8C458E3
@@ -1036,18 +1012,6 @@ http://s2.00x00.es/20600/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Silk Sport 2 HD Georgia" group-title="Спортивные",Silk Sport 2 HD Georgia
 http://s2.00x00.es/20601/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Silk Sport 3 HD Georgia" group-title="Спортивные",Silk Sport 3 HD Georgia
-http://s2.00x00.es/20602/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Bein Sport 1 HD" group-title="Спортивные",Bein Sport 1 HD
-http://s2.00x00.es/10422/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Bein Sport 2 HD" group-title="Спортивные",Bein Sport 2 HD
-http://s2.00x00.es/10423/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Bein Sport 3 HD" group-title="Спортивные",Bein Sport 3 HD
-http://s2.00x00.es/10424/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="Bein Sport 4 HD" group-title="Спортивные",Bein Sport 4 HD
 http://s2.00x00.es/21104/index.m3u8?token=0C0BB8C458E3
 
@@ -1059,18 +1023,6 @@ http://s2.00x00.es/21157/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="EUROSPORT 2 TR" group-title="Спортивные",EUROSPORT 2 TR
 http://s2.00x00.es/21158/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Premium 2 HD" group-title="Спортивные",Arena Premium 2 HD
-http://s2.00x00.es/20604/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Premium 3 HD" group-title="Спортивные",Arena Premium 3 HD
-http://s2.00x00.es/20605/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Premium 4 HD" group-title="Спортивные",Arena Premium 4 HD
-http://s2.00x00.es/20606/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Premium 5 HD" group-title="Спортивные",Arena Premium 5 HD
-http://s2.00x00.es/20607/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Fint Ga 1" group-title="Спортивные",Fint Ga 1
 http://s2.00x00.es/10530/index.m3u8?token=0C0BB8C458E3
@@ -1183,6 +1135,9 @@ http://s2.00x00.es/10450/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Спорт 3 Украина" group-title="Спортивные",Спорт 3 Украина
 http://s2.00x00.es/20613/index.m3u8?token=0C0BB8C458E3
 
+#EXTINF:-1 tvg-name="Спорт 4 Украина" group-title="Спортивные",Спорт 4 Украина
+http://s2.00x00.es/20614/index.m3u8?token=0C0BB8C458E3
+
 #EXTINF:-1 tvg-name="УПЛ ТВ 1" group-title="Спортивные",УПЛ ТВ 1
 http://s2.00x00.es/10444/index.m3u8?token=0C0BB8C458E3
 
@@ -1228,9 +1183,6 @@ http://s2.00x00.es/10588/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Maincast Sport" group-title="Спортивные",Maincast Sport
 http://s2.00x00.es/20925/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Maincast Кіберспорт" group-title="Спортивные",Maincast Кіберспорт
-http://s2.00x00.es/20926/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="Dynamo Kyiv TV HD" group-title="Спортивные",Dynamo Kyiv TV HD
 http://s2.00x00.es/10586/index.m3u8?token=0C0BB8C458E3
 
@@ -1246,8 +1198,8 @@ http://s2.00x00.es/10475/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Extreme Sports" group-title="Спортивные",Extreme Sports
 http://s2.00x00.es/10460/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Хоккейный HD" group-title="Спортивные",Хоккейный HD
-http://s2.00x00.es/10477/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Russian Extreme TV" group-title="Спортивные",Russian Extreme TV
+http://s2.00x00.es/10461/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="NHL" group-title="Спортивные",NHL
 http://s2.00x00.es/10419/index.m3u8?token=0C0BB8C458E3
@@ -1278,9 +1230,6 @@ http://s2.00x00.es/10420/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="FightBox HD" group-title="Спортивные",FightBox HD
 http://s2.00x00.es/10449/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Fight" group-title="Спортивные",Arena Fight
-http://s2.00x00.es/20609/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Матч! Боец" group-title="Спортивные",Матч! Боец
 http://s2.00x00.es/10453/index.m3u8?token=0C0BB8C458E3
@@ -1318,9 +1267,6 @@ http://s2.00x00.es/10476/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Golf TV HD" group-title="Спортивные",Golf TV HD
 http://s2.00x00.es/10417/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Super-Tennis HD" group-title="Спортивные",Super-Tennis HD
-http://s2.00x00.es/10418/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="DAZN 1" group-title="Спортивные",DAZN 1
 http://s2.00x00.es/10404/index.m3u8?token=0C0BB8C458E3
 
@@ -1335,12 +1281,6 @@ http://s2.00x00.es/10407/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="ESPN 1 USA" group-title="Спортивные",ESPN 1 USA
 http://s2.00x00.es/10408/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="ESPN 2 USA" group-title="Спортивные",ESPN 2 USA
-http://s2.00x00.es/10409/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Sky Sport Bundesliga 1 HD" group-title="Спортивные",Sky Sport Bundesliga 1 HD
-http://s2.00x00.es/10416/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Sky Sport 1 HD" group-title="Спортивные",Sky Sport 1 HD
 http://s2.00x00.es/10413/index.m3u8?token=0C0BB8C458E3
@@ -1368,12 +1308,6 @@ http://s2.00x00.es/10436/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Nova Sport 1" group-title="Спортивные",Nova Sport 1
 http://s2.00x00.es/10441/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Digi Sport 1 HD" group-title="Спортивные",Digi Sport 1 HD
-http://s2.00x00.es/10437/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Digi Sport 2 HD" group-title="Спортивные",Digi Sport 2 HD
-http://s2.00x00.es/10438/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Digi Sport 3 HD" group-title="Спортивные",Digi Sport 3 HD
 http://s2.00x00.es/10439/index.m3u8?token=0C0BB8C458E3
@@ -1491,10 +1425,4 @@ http://s2.00x00.es/21077/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Q Sport 3 Football HD" group-title="Спортивные",Q Sport 3 Football HD
 http://s2.00x00.es/21078/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Q Sport int. HD" group-title="Спортивные",Q Sport int. HD
-http://s2.00x00.es/21079/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Arena Premium 1 HD" group-title="Спортивные",Arena Premium 1 HD
-http://s2.00x00.es/20603/index.m3u8?token=0C0BB8C458E3
 
