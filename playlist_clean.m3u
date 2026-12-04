@@ -130,72 +130,6 @@ http://45.129.141.180:9981/stream/channelid/877537711?profile=iptv.org.ua
 #EXTVLCOPT:network-caching=1000
 http://45.129.141.180:9981/stream/channelid/1363722412?profile=iptv.org.ua
 
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч ТВ
-http://195.64.140.147:10003/993
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Арена
-http://195.64.140.147:10096/96
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Боец
-http://195.64.140.147:10097/97
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Sport 5
-http://195.64.140.147:10098/98
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Страна
-http://195.64.140.147:10099/99
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 1 HD
-http://195.64.140.147:10100/100
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 2 HD
-http://195.64.140.147:10101/101
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 3 HD
-http://195.64.140.147:10102/102
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Премьер HD
-http://195.64.140.147:10103/99103
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Планета
-http://195.64.140.147:10104/104
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч HD
-http://195.64.140.147:10105/105
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",TRT Sport
-http://195.64.140.147:10106/106
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Футбол
-http://195.64.140.147:10107/107
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",КХЛ ТВ
-http://195.64.140.147:10108/108
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",КХЛ ТВ HD
-http://195.64.140.147:10109/109
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",MMA-TV
-http://195.64.140.147:10110/110
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мир Баскетболла
-http://195.64.140.147:10111/111
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Extreme Sort Channel
-http://195.64.140.147:10112/112
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viasat Sort
-http://195.64.140.147:10113/113
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 1 HD
-http://195.64.140.147:10114/114
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 2 HD
-http://195.64.140.147:10115/115
-
-#EXTINF:-1 group-title="LLC G&G-Telecom",Ziggo Golf
-http://195.64.140.147:10116/116
-
 #EXTINF:-1 group-title="SPORT 🏆",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
@@ -444,6 +378,9 @@ http://s2.00x00.es/20602/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Bein Sport 1 HD" group-title="Спортивные",Bein Sport 1 HD
 http://s2.00x00.es/10422/index.m3u8?token=0C0BB8C458E3
+
+#EXTINF:-1 tvg-name="Bein Sport 2 HD" group-title="Спортивные",Bein Sport 2 HD
+http://s2.00x00.es/10423/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Bein Sport 3 HD" group-title="Спортивные",Bein Sport 3 HD
 http://s2.00x00.es/10424/index.m3u8?token=0C0BB8C458E3
@@ -706,9 +643,6 @@ http://s2.00x00.es/10476/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Golf TV HD" group-title="Спортивные",Golf TV HD
 http://s2.00x00.es/10417/index.m3u8?token=0C0BB8C458E3
 
-#EXTINF:-1 tvg-name="Super-Tennis HD" group-title="Спортивные",Super-Tennis HD
-http://s2.00x00.es/10418/index.m3u8?token=0C0BB8C458E3
-
 #EXTINF:-1 tvg-name="DAZN 1" group-title="Спортивные",DAZN 1
 http://s2.00x00.es/10404/index.m3u8?token=0C0BB8C458E3
 
@@ -796,6 +730,9 @@ http://s2.00x00.es/10489/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Arena Sport 1 HD" group-title="Спортивные",Arena Sport 1 HD
 http://s2.00x00.es/10490/index.m3u8?token=0C0BB8C458E3
 
+#EXTINF:-1 tvg-name="Arena Sport 2 HD" group-title="Спортивные",Arena Sport 2 HD
+http://s2.00x00.es/10491/index.m3u8?token=0C0BB8C458E3
+
 #EXTINF:-1 tvg-name="Arena Sport 4 HD" group-title="Спортивные",Arena Sport 4 HD
 http://s2.00x00.es/10493/index.m3u8?token=0C0BB8C458E3
 
@@ -804,6 +741,9 @@ http://s2.00x00.es/10494/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Arena Sport 6 HD" group-title="Спортивные",Arena Sport 6 HD
 http://s2.00x00.es/10495/index.m3u8?token=0C0BB8C458E3
+
+#EXTINF:-1 tvg-name="Arena Sport 8 HD" group-title="Спортивные",Arena Sport 8 HD
+http://s2.00x00.es/10497/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Go3 Sport" group-title="Спортивные",Go3 Sport
 http://s2.00x00.es/10525/index.m3u8?token=0C0BB8C458E3
@@ -840,9 +780,6 @@ http://s2.00x00.es/20586/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="CANAL+ Sport 4 HD" group-title="Спортивные",CANAL+ Sport 4 HD
 http://s2.00x00.es/20587/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="CANAL+ Sport 5 HD" group-title="Спортивные",CANAL+ Sport 5 HD
-http://s2.00x00.es/20588/index.m3u8?token=0C0BB8C458E3
 
 #EXTINF:-1 tvg-name="Polsat Sport" group-title="Спортивные",Polsat Sport
 http://s2.00x00.es/10590/index.m3u8?token=0C0BB8C458E3
