@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://url-epg-anda.com" refresh="43200"
-#EXTINF:-1,🛠🚦05.12.2026|08-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠🚦09.12.2026|10-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -41,21 +41,6 @@ http://212.42.102.51:802/play/match_strana_hls
 #EXTINF:-1 group-title="SPORT 🏆",Матч ТВ HD
 http://212.42.102.51:802/play/matchhd_hls
 
-#EXTINF:-1 group-title="SPORT 🏆",Match_Football_1_HD
-http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Match_Football_2_HD
-http://31.148.5.241:80/Match_Football_2_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Match_Football_3_HD
-http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport_1_HD
-http://31.148.5.241:80/Eurosport_1_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport_2_HD
-http://31.148.5.241:80/Eurosport_2_HD/index.m3u8
-
 #EXTINF:-1 group-title="SPORT 🏆",Матч ТВ
 http://31.131.141.195:8000/play/1030/index.m3u8
 
@@ -82,9 +67,6 @@ http://217.174.225.146/hls/ch004_720/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",Sports Grid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 group-title="SPORT 🏆",Real Madrid
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
@@ -119,18 +101,6 @@ http://200.108.187.214:8000/play/a091/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆", ESPN 3
 http://200.108.187.214:8000/play/a0c3/index.m3u8
 
-#EXTINF:-1 group-title="SPORT 🏆",ONEPLAY1-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/177253733?profile=iptv.org.ua
-
-#EXTINF:-1 group-title="SPORT 🏆",ONEPLAY2-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/1716506983?profile=iptv.org.ua
-
-#EXTINF:-1 group-title="SPORT 🏆", ONEPLAY3-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/1597775099?profile=iptv.org.ua
-
 #EXTINF:-1 group-title="SPORT 🏆", EUROSPORT1-ali3 cz
 #EXTVLCOPT:network-caching=1000
 http://45.129.141.180:9981/stream/channelid/718615486?profile=iptv.org.ua
@@ -153,21 +123,6 @@ http://45.129.141.180:9981/stream/channelid/1363722412?profile=iptv.org.ua
 
 #EXTINF:-1 group-title="SPORT 🏆",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 1
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 2
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 3
-http://31.148.5.241/Match_Football_3_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport 1 HD
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport 2 HD
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
 
 #EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ БОЕЦ
 http://91.205.196.7:8000/play/a02s
@@ -328,234 +283,138 @@ http://46.149.222.219:18002/eurosport1hd
 #EXTINF:1 grouptitle="Polsat Sport" ,Eurosport 2
 http://46.149.222.219:18002/eurosport2hd
 
-#EXTINF:-1 tvg-name="Eurosport 1 HD" group-title="Спортивные",Eurosport 1 HD
-http://s2.00x00.es/10446/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="186" tvg-name="186" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%91%D0%BE%D0%BA%D1%81%20%D0%A2%D0%92%20HD.png" group-title="Спорт",БОКС ТВ
+https://live.uspeh.my/8201/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Eurosport 2 HD" group-title="Спортивные",Eurosport 2 HD
-http://s2.00x00.es/10447/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="15" tvg-name="15" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%90%D0%A2%D0%A7!%20+0%20(%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4).png" group-title="Спорт",МАТЧ!
+https://live.uspeh.my/8016/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Eurosport 4K" group-title="Спортивные",Eurosport 4K
-http://s2.00x00.es/20590/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="167" tvg-name="167" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%90%D0%A2%D0%A7!%20+0%20(%D0%91%D0%B5%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4).png" group-title="Спорт",МАТЧ! HD
+https://live.uspeh.my/8179/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Премьер" group-title="Спортивные",Матч! Премьер
-http://s2.00x00.es/20951/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="26" tvg-name="26" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%91%D0%BE%D0%B5%D1%86%20HD.png" group-title="Спорт",МАТЧ! БОЕЦ
+https://live.uspeh.my/8027/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Премьер HD" group-title="Спортивные",Матч! Премьер HD
-http://s2.00x00.es/10455/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="17" tvg-name="17" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%90%D1%80%D0%B5%D0%BD%D0%B0%20HD%20orig.png" group-title="Спорт",МАТЧ! АРЕНА
+https://live.uspeh.my/8018/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч Футбол 1" group-title="Спортивные",Матч Футбол 1
-http://s2.00x00.es/11950/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="18" tvg-name="18" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B0%20HD.png" group-title="Спорт",МАТЧ! СТРАНА
+https://live.uspeh.my/8019/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч Футбол 2" group-title="Спортивные",Матч Футбол 2
-http://s2.00x00.es/11951/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="22" tvg-name="22" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%9F%D1%80%D0%B5%D0%BC%D1%8C%D0%B5%D1%80%20FHD.png" group-title="Спорт",МАТЧ! ПРЕМЬЕР
+https://live.uspeh.my/8023/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч Футбол 3" group-title="Спортивные",Матч Футбол 3
-http://s2.00x00.es/11952/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="937" tvg-name="937" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0.png" group-title="Спорт",МАТЧ! ПЛАНЕТА
+https://live.uspeh.my/8549/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 1 HD" group-title="Спортивные",Матч! Футбол 1 HD
-http://s2.00x00.es/10457/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="23" tvg-name="23" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%98%D0%B3%D1%80%D0%B0%20FHD.png" group-title="Спорт",МАТЧ! ИГРА
+https://live.uspeh.my/8024/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 2 HD" group-title="Спортивные",Матч! Футбол 2 HD
-http://s2.00x00.es/10458/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="20" tvg-name="20" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%201%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 1
+https://live.uspeh.my/8021/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 3 HD" group-title="Спортивные",Матч! Футбол 3 HD
-http://s2.00x00.es/10459/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="217" tvg-name="217" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%201%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 1 HD
+https://live.uspeh.my/8236/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 1 FHD" group-title="Спортивные",Матч! Футбол 1 FHD
-http://s2.00x00.es/10462/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="21" tvg-name="21" arc-timeshift="336" arc-time="336" catchup="shift" catchup-days="14" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%202%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 2
+https://live.uspeh.my/8022/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 2 FHD" group-title="Спортивные",Матч! Футбол 2 FHD
-http://s2.00x00.es/10463/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="218" tvg-name="218" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%202%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 2 HD
+https://live.uspeh.my/8237/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Матч! Футбол 3 FHD" group-title="Спортивные",Матч! Футбол 3 FHD
-http://s2.00x00.es/10464/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="28" tvg-name="28" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%203%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 3
+https://live.uspeh.my/8029/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Окко Футбол HD" group-title="Спортивные",Окко Футбол HD
-http://s2.00x00.es/10515/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="219" tvg-name="219" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%9C%D0%B0%D1%82%D1%87!%20%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%203%20FHD.png" group-title="Спорт",МАТЧ! ФУТБОЛ 3 HD
+https://live.uspeh.my/8238/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Окко Прайм Спорт" group-title="Спортивные",Окко Прайм Спорт
-http://s2.00x00.es/10517/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="475" tvg-name="475" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB%20HD.png" group-title="Спорт",Футбол HD
+https://live.uspeh.my/8147/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Setanta Sports 1 HD UZ" group-title="Спортивные",Setanta Sports 1 HD UZ
-http://s2.00x00.es/20610/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="1381" tvg-name="1381" arc-timeshift="72" arc-time="72" catchup="shift" catchup-days="3" tvg-logo="https://icon.uspeh-bil.ru/icon/volley.png" group-title="Спорт",Волейбол HD
+https://live.uspeh.my/9192/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Setanta Sports 2 HD UZ" group-title="Спортивные",Setanta Sports 2 HD UZ
-http://s2.00x00.es/20851/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="548" tvg-name="548" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/myach.png" group-title="Спорт",МЯЧ HD
+https://live.uspeh.my/8368/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Setanta Sports 1 Georgia" group-title="Спортивные",Setanta Sports 1 Georgia
-http://s2.00x00.es/10466/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="547" tvg-name="547" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/hockey_tv.png" group-title="Спорт",ХОККЕЙ ТВ HD
+https://live.uspeh.my/8367/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Setanta Sports 2 Georgia" group-title="Спортивные",Setanta Sports 2 Georgia
-http://s2.00x00.es/10467/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="24" tvg-name="24" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/KHL%20HD.png" group-title="Спорт",KHL
+https://live.uspeh.my/8025/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Setanta Sports 3 Georgia" group-title="Спортивные",Setanta Sports 3 Georgia
-http://s2.00x00.es/10468/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="272" tvg-name="272" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/KHL%20Prime%20FHD.png" group-title="Спорт",KHL Prime HD
+https://live.uspeh.my/8297/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Silk Sport 1 HD Georgia" group-title="Спортивные",Silk Sport 1 HD Georgia
-http://s2.00x00.es/20600/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="13" tvg-name="13" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Eurosport%201%20HD.png" group-title="Спорт",Eurosport 1
+https://live.uspeh.my/8013/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Silk Sport 2 HD Georgia" group-title="Спортивные",Silk Sport 2 HD Georgia
-http://s2.00x00.es/20601/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="166" tvg-name="166" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Eurosport%20HD%20DE.png" group-title="Спорт",Eurosport 1 HD
+https://live.uspeh.my/8178/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Bein Sport 4 HD" group-title="Спортивные",Bein Sport 4 HD
-http://s2.00x00.es/21104/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="562" tvg-name="562" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/EUROSPORT%202%20HD%20SE.png" group-title="Спорт",Eurosport 2
+https://live.uspeh.my/8014/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Bein Sport 5 HD" group-title="Спортивные",Bein Sport 5 HD
-http://s2.00x00.es/21105/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="151" tvg-name="151" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/EUROSPORT%202%20HD%20SE.png" group-title="Спорт",Eurosport 2 HD
+https://live.uspeh.my/8163/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="EUROSPORT 1 TR" group-title="Спортивные",EUROSPORT 1 TR
-http://s2.00x00.es/21157/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="626" tvg-name="626" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/SKY%20SPORTS%20F1%20UK.png" group-title="Спорт",Sky Sports F1 HD UK
+https://live.uspeh.my/8688/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="EUROSPORT 2 TR" group-title="Спортивные",EUROSPORT 2 TR
-http://s2.00x00.es/21158/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="92" tvg-name="92" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Extreme%20Sports%20orig.png" group-title="Спорт",Extreme Sports Channel
+https://live.uspeh.my/8098/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Суспільне Спорт" group-title="Спортивные",Суспільне Спорт
-http://s2.00x00.es/10589/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="14" tvg-name="14" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Viju+%20Sport%20HD%20orig.png" group-title="Спорт",viju+ Sport HD
+https://live.uspeh.my/8015/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Спорт 3 Украина" group-title="Спортивные",Спорт 3 Украина
-http://s2.00x00.es/20613/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="174" tvg-name="174" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%96%D0%98%D0%92%D0%98!%20HD.png" group-title="Спорт",ЖИВИ!
+https://live.uspeh.my/8187/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Спорт 4 Украина" group-title="Спортивные",Спорт 4 Украина
-http://s2.00x00.es/20614/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="417" tvg-name="417" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Setanta%20Sports%201%20HD.png" group-title="Спорт",Setanta Sports 1 HD
+https://live.uspeh.my/8565/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="UPL.TV HD" group-title="Спортивные",UPL.TV HD
-http://s2.00x00.es/10514/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="610" tvg-name="610" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/Setanta%20Sports%202%20HD.png" group-title="Спорт",Setanta Sports 2 HD
+https://live.uspeh.my/8676/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="AutoSport HD" group-title="Спортивные",AutoSport HD
-http://s2.00x00.es/20612/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="796" tvg-name="796" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20HD.png" group-title="Спорт",BOX Be On Edge HD
+https://live.uspeh.my/8423/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="BOX TV UA HD" group-title="Спортивные",BOX TV UA HD
-http://s2.00x00.es/20997/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="794" tvg-name="794" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20Live%201%20HD.png" group-title="Спорт",BOX Be On Edge Live 1 HD
+https://live.uspeh.my/8421/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Basketball UA HD" group-title="Спортивные",Basketball UA HD
-http://s2.00x00.es/20998/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="795" tvg-name="795" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20Live%202%20HD.png" group-title="Спорт",BOX Be On Edge Live 2 HD
+https://live.uspeh.my/8422/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Volleyball UA HD" group-title="Спортивные",Volleyball UA HD
-http://s2.00x00.es/20999/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="860" tvg-name="860" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Be%20On%20Edge%20Live%203%20HD.png" group-title="Спорт",BOX Be On Edge Live 3 HD
+https://live.uspeh.my/8467/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Hockey UA HD" group-title="Спортивные",Hockey UA HD
-http://s2.00x00.es/21080/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="806" tvg-name="806" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20HD.png" group-title="Спорт",BOX SportCast HD
+https://live.uspeh.my/8436/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Futball UA HD" group-title="Спортивные",Futball UA HD
-http://s2.00x00.es/21081/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="851" tvg-name="851" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%201%20HD.png" group-title="Спорт",BOX SportCast Live 1 HD
+https://live.uspeh.my/8981/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Futball 2 UA HD" group-title="Спортивные",Futball 2 UA HD
-http://s2.00x00.es/21082/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="852" tvg-name="852" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%202%20HD.png" group-title="Спорт",BOX SportCast Live 2 HD
+https://live.uspeh.my/8447/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Futball 3 UA HD" group-title="Спортивные",Futball 3 UA HD
-http://s2.00x00.es/21083/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="853" tvg-name="853" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%203%20HD.png" group-title="Спорт",BOX SportCast Live 3 HD
+https://live.uspeh.my/8451/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Futzal UA HD" group-title="Спортивные",Futzal UA HD
-http://s2.00x00.es/21084/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="854" tvg-name="854" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%204%20HD.png" group-title="Спорт",BOX SportCast Live 4 HD
+https://live.uspeh.my/8459/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Divi Sport HD" group-title="Спортивные",Divi Sport HD
-http://s2.00x00.es/10588/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="855" tvg-name="855" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%205%20HD.png" group-title="Спорт",BOX SportCast Live 5 HD
+https://live.uspeh.my/8460/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Maincast Sport" group-title="Спортивные",Maincast Sport
-http://s2.00x00.es/20925/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="856" tvg-name="856" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%206%20HD.png" group-title="Спорт",BOX SportCast Live 6 HD
+https://live.uspeh.my/8463/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Maincast Кіберспорт" group-title="Спортивные",Maincast Кіберспорт
-http://s2.00x00.es/20926/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="857" tvg-name="857" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%207%20HD.png" group-title="Спорт",BOX SportCast Live 7 HD
+https://live.uspeh.my/8464/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Футбол" group-title="Спортивные",Футбол
-http://s2.00x00.es/10473/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="858" tvg-name="858" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%208%20HD.png" group-title="Спорт",BOX SportCast Live 8 HD
+https://live.uspeh.my/8465/video.m3u8?token=L63kuWtcoB6mpHg2
 
-#EXTINF:-1 tvg-name="Футбольный HD" group-title="Спортивные",Футбольный HD
-http://s2.00x00.es/10475/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Extreme Sports" group-title="Спортивные",Extreme Sports
-http://s2.00x00.es/10460/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Хоккейный HD" group-title="Спортивные",Хоккейный HD
-http://s2.00x00.es/10477/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="KHL" group-title="Спортивные",KHL
-http://s2.00x00.es/10469/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="KHL HD" group-title="Спортивные",KHL HD
-http://s2.00x00.es/10470/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="KHL Prime" group-title="Спортивные",KHL Prime
-http://s2.00x00.es/10471/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="KHL Prime HD" group-title="Спортивные",KHL Prime HD
-http://s2.00x00.es/10472/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Бокс ТВ" group-title="Спортивные",Бокс ТВ
-http://s2.00x00.es/10506/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="MMA-TV!" group-title="Спортивные",MMA-TV!
-http://s2.00x00.es/10508/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Матч! Боец" group-title="Спортивные",Матч! Боец
-http://s2.00x00.es/10453/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Мир Баскетбола" group-title="Спортивные",Мир Баскетбола
-http://s2.00x00.es/10513/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Старт Баскет HD" group-title="Спортивные",Старт Баскет HD
-http://s2.00x00.es/20611/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Старт HD" group-title="Спортивные",Старт HD
-http://s2.00x00.es/10465/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Старт Триумф HD" group-title="Спортивные",Старт Триумф HD
-http://s2.00x00.es/20621/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Матч! Арена" group-title="Спортивные",Матч! Арена
-http://s2.00x00.es/10452/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Матч! Страна" group-title="Спортивные",Матч! Страна
-http://s2.00x00.es/10456/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Матч! Игра" group-title="Спортивные",Матч! Игра
-http://s2.00x00.es/10454/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Спортивный HD" group-title="Спортивные",Спортивный HD
-http://s2.00x00.es/10476/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Tennis channel international" group-title="Спортивные",Tennis channel international
-http://s2.00x00.es/10594/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport Extra 1 HD" group-title="Спортивные",Polsat Sport Extra 1 HD
-http://s2.00x00.es/10580/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport Extra 2 HD" group-title="Спортивные",Polsat Sport Extra 2 HD
-http://s2.00x00.es/10581/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport Extra 3 HD" group-title="Спортивные",Polsat Sport Extra 3 HD
-http://s2.00x00.es/10582/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport" group-title="Спортивные",Polsat Sport
-http://s2.00x00.es/10590/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport Premium 1" group-title="Спортивные",Polsat Sport Premium 1
-http://s2.00x00.es/10591/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Polsat Sport Premium 2" group-title="Спортивные",Polsat Sport Premium 2
-http://s2.00x00.es/10592/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Bein Sports XTRA" group-title="Спортивные",Bein Sports XTRA
-http://s2.00x00.es/10595/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="DAZN Womens Football" group-title="Спортивные",DAZN Womens Football
-http://s2.00x00.es/10596/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="World Poker Tour HD" group-title="Спортивные",World Poker Tour HD
-http://s2.00x00.es/10597/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Red Bull TV HD" group-title="Спортивные",Red Bull TV HD
-http://s2.00x00.es/10599/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Спорт ТВ Беларусь HD" group-title="Спортивные",Спорт ТВ Беларусь HD
-http://s2.00x00.es/21076/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Q Sport 2 Arena HD" group-title="Спортивные",Q Sport 2 Arena HD
-http://s2.00x00.es/21077/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Q Sport 3 Football HD" group-title="Спортивные",Q Sport 3 Football HD
-http://s2.00x00.es/21078/index.m3u8?token=0C0BB8C458E3
-
-#EXTINF:-1 tvg-name="Q Sport int. HD" group-title="Спортивные",Q Sport int. HD
-http://s2.00x00.es/21079/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 CUID="116" number="2" tvg-id="859" tvg-name="859" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%209%20HD.png" group-title="Спорт",BOX SportCast Live 9 HD
+https://live.uspeh.my/8466/video.m3u8?token=L63kuWtcoB6mpHg2
 
