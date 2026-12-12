@@ -250,39 +250,6 @@ http://213.91.179.28:8000/play/a08f
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 4 HD
 http://213.91.179.28:8000/play/a05n
 
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport HD
-http://46.149.222.219:18002/polsatsporthd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Canal+ Sport HD
-http://46.149.222.219:18002/canalplussporthd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Canal + Sport 2 HD
-http://46.149.222.219:18002/canalplussport2hd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport Premium 1
-http://46.149.222.219:18002/polsatsportpremium1
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport Premium 2
-http://46.149.222.219:18002/polsatsportpremium2
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport Fight HD
-http://46.149.222.219:18002/polsatsportfighthd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,TVP Sport HD
-http://46.149.222.219:18002/tvpsporthd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport Extra HD
-http://46.149.222.219:18002/polsatsportextrahd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Polsat Sport News HD
-http://46.149.222.219:18002/polsatsportnewshd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Eurosport 1
-http://46.149.222.219:18002/eurosport1hd
-
-#EXTINF:1 grouptitle="Polsat Sport" ,Eurosport 2
-http://46.149.222.219:18002/eurosport2hd
-
 #EXTINF:-1 CUID="116" number="2" tvg-id="186" tvg-name="186" arc-timeshift="168" arc-time="168" catchup="shift" catchup-days="7" tvg-logo="https://icon.uspeh-bil.ru/icon/%D0%91%D0%BE%D0%BA%D1%81%20%D0%A2%D0%92%20HD.png" group-title="Спорт",БОКС ТВ
 https://live.uspeh.my/8201/video.m3u8?token=L63kuWtcoB6mpHg2
 
