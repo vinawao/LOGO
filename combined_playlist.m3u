@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-19T19:33:47.712671 UTC
+# Generated on 2026-12-19T22:49:17.534083 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
 #GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Cricket", SA vs ENG - A SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Cricket", SA-W vs IND-W - A SPORTS HD
 https://live.msnetworks.net/a-sports/master.m3u8
 
 
