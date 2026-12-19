@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://url-epg-anda.com" refresh="43200"
-#EXTINF:-1,🚦❄️17.12.2026|09-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️19.12.2026|11-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -92,15 +92,6 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",UNBEATEN
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="SPORT 🏆",PX SPORTS
-http://200.108.187.214:8000/play/a0ku/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆", ESPN
-http://200.108.187.214:8000/play/a091/index.m3u8
-
-#EXTINF:-1 group-title="SPORT 🏆", ESPN 3
-http://200.108.187.214:8000/play/a0c3/index.m3u8
-
 #EXTINF:-1 group-title="SPORT 🏆",ONEPLAY1-kolo cz
 #EXTVLCOPT:network-caching=1000
 http://45.129.141.180:9981/stream/channelid/177253733?profile=iptv.org.ua
@@ -127,36 +118,6 @@ http://45.129.141.180:9981/stream/channelid/1363722412?profile=iptv.org.ua
 
 #EXTINF:-1 group-title="SPORT 🏆",Матч Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ БОЕЦ
-http://91.205.196.7:8000/play/a02s
-
-#EXTINF:-1 group-title="Армения test🇦🇲",FAST SPORT HD
-http://91.205.196.7:8000/play/a02t
-
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ПЛАНЕТА
-http://91.205.196.7:8000/play/a02u
-
-#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 1 HD
-http://91.205.196.7:8000/play/a02v
-
-#EXTINF:-1 group-title="Армения test🇦🇲",EUROSPORT 2 HD
-http://91.205.196.7:8000/play/a02w
-
-#EXTINF:-1 group-title="Армения test🇦🇲",Ֆիթնես ՏՎ HD
-http://91.205.196.7:8000/play/a02x
-
-#EXTINF:-1 group-title="Армения test🇦🇲",VIJU+SPORT
-http://91.205.196.7:8000/play/a02y
-
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ФУТБОЛ 1 HD
-http://91.205.196.7:8000/play/a02z
-
-#EXTINF:-1 group-title="Армения test🇦🇲",МАТЧ ФУТБОЛ 2 HD
-http://91.205.196.7:8000/play/a030
-
-#EXTINF:-1 group-title="Армения test🇦🇲",MATCH PREMYER
-http://91.205.196.7:8000/play/a03l
 
 #EXTINF:-1 group-title="SPORT 🏆",PREMIERSPRT1 HD EN
 http://31.43.191.125:8080/restream/restream/1685
@@ -220,6 +181,15 @@ http://85.117.61.84/setanta3/index.m3u8
 
 #EXTINF:-1 group-title="ТЕСТ-04-11",eurosport1 EN
 http://85.117.37.43/eurosport1/index.m3u8
+
+#EXTINF:-1 group-title="ТЕСТ-19-12",Матч ТВ
+http://185.249.173.133:3333/play/a0as/index.m3u8
+
+#EXTINF:-1 group-title="ТЕСТ-19-12",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
+
+#EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
 
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 1 HD
 http://213.91.179.28:8000/play/a0as
@@ -373,4 +343,43 @@ https://live.uspeh.my/8465/video.m3u8?token=JNbLLwxquHVfzGHP
 
 #EXTINF:-1 CUID="116" number="2" tvg-id="859" tvg-name="859" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%209%20HD.png" group-title="Спорт",BOX SportCast Live 9 HD
 https://live.uspeh.my/8466/video.m3u8?token=JNbLLwxquHVfzGHP
+
+#EXTINF:-1 group-title="Antenna TV", Eurosport 1
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Eurosport 2
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 1
+https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
+https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports
+https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Okko Эфир
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
+https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 1 HD
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 2 HD
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 3 HD
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Арена
+https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Страна
+https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Планета
+https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
 
