@@ -1,12 +1,14 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-19T04:12:24.441354 UTC
+# Generated on 2026-12-19T10:29:18.751218 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Stade%20Bordelais%20Vs%20Lorient.jpg" group-title="Football", Stade Bordelais Vs Lorient - beIN XTRA - AQ
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https
+#GROUP:Cricket
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricket", AUS vs NZ - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Cricket", AUS vs NZ - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 
 ==================================================
