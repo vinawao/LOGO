@@ -1,16 +1,12 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-20T19:06:27.905894 UTC
+# Generated on 2026-12-20T23:07:51.986395 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Cricket", ILT20 vs ILT20 - SandBrix HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Cricket", ILT20 vs ILT20 - UNITE8 HIN HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="Cricket", ILT T20 Vs ILT T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#GROUP:American football
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cardinals%20vs%20Jet.jpg" group-title="American football", Cardinals vs Jet - NBA LIVE
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8
 
 
 ==================================================
