@@ -1,24 +1,18 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-23T05:02:49.091558 UTC
+# Generated on 2026-12-23T13:13:45.260922 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
 #GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="Cricket", South Africa Women Vs India Women - A SPORTS HD
-https://live.msnetworks.net/a-sports/master.m3u8
-
-#GROUP:Boxing
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20Vs%20WWE%20NXT.jpg" group-title="Boxing", WWE NXT Vs WWE NXT - NXT FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20Vs%20WWE%20NXT.jpg" group-title="Boxing", WWE NXT Vs WWE NXT - NXT HD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20Vs%20WWE%20NXT.jpg" group-title="Boxing", WWE NXT Vs WWE NXT - NXT SD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
-
-#GROUP:Hockey
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20York%20Rangers%20Vs%20New%20Jersey%20Devils.jpg" group-title="Hockey", New York Rangers Vs New Jersey Devils - STREAM+ HD
-https://file.genoads.com/ch1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 
 ==================================================
