@@ -1,18 +1,8 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-23T13:13:45.260922 UTC
+# Generated on 2026-12-23T19:47:41.599444 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
-
-#GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20Strikers%20vs%20Sydney%20Thunder.jpg" group-title="Cricket", Adelaide Strikers vs Sydney Thunder - SandBrix - HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 
 ==================================================
