@@ -1,26 +1,20 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-26T17:25:45.040277 UTC
+# Generated on 2026-12-26T21:28:13.763076 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
 #GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - A SPORTS - AQ
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#GROUP:American football
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Northwestern%20Wildcats%20vs%20Virginia%20Cavaliers.jpg" group-title="American football", Northwestern Wildcats vs Virginia Cavaliers - SM IPTV Live
+https://playztv.pages.dev/sss/index.m3u8
 
 #GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/City%20Club%20Dhaka%20vs%20Abahani%20Limited%20Dhaka.jpg" group-title="Football", City Club Dhaka vs Abahani Limited Dhaka - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hull%20City%20vs%20Liverpool%20FC.jpg" group-title="Football", Hull City vs Liverpool FC - SKY SPORTS PL - AQ
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
 
 ==================================================
