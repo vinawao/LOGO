@@ -1,38 +1,26 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-26T04:53:33.576684 UTC
+# Generated on 2026-12-26T11:28:45.427520 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:American football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Denver%20Broncos%20vs%20Buffalo%20Bills.jpg" group-title="American football", Denver Broncos vs Buffalo Bills - SPORTCAST - AQ
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8
-
-#GROUP:Basketball
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Lakers%20vs%20Philadelphia%2076ers.jpg" group-title="Basketball", Los Angeles Lakers vs Philadelphia 76ers - HD QUALITY
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="Basketball", Minnesota Timberwolves vs Oklahoma City Thunder - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
 #GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg" group-title="Cricket", Australia vs New Zealand - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg" group-title="Cricket", Australia vs New Zealand - PTV SPORTS HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Sixers%20vs%20Brisbane%20Heat.jpg" group-title="Cricket", Sydney Sixers vs Brisbane Heat - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
 
-#GROUP:WWE
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - WWE LIVE FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - NETFLIX FHD
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - SMACKDOWN HD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - NETFLIX HD
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - SMACKDOWN SD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg" group-title="WWE", SmackDown vs SmackDown - NETFLIX SD
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
+#GROUP:Football
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/City%20Club%20Dhaka%20vs%20Abahani%20Limited%20Dhaka.jpg" group-title="Football", City Club Dhaka vs Abahani Limited Dhaka - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel8.flv
 
 
 ==================================================
