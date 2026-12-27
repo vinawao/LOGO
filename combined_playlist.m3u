@@ -1,44 +1,14 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-27T08:19:55.122790 UTC
+# Generated on 2026-12-27T15:54:26.925902 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:American football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg" group-title="American football", Minnesota Vikings vs Washington Commanders - SD STREAM
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8
-
-#GROUP:Basketball
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg" group-title="Basketball", Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
-https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg" group-title="Basketball", Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ
-https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg" group-title="Basketball", Chicago Bulls vs Detroit Pistons - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg" group-title="Basketball", Dallas Mavericks vs Phoenix Suns - NBA SUNS AQ
-https://digitalstream.nba.com/s/q/iq__iJgknxVZrxzM54ti24SftDujU3c/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg" group-title="Basketball", Dallas Mavericks vs Phoenix Suns - NBA MAVERICK AQ
-https://digitalstream.nba.com/s/q/iq__3Rmzp98U5uMkmyp7PBXm75SQ5pcn/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg" group-title="Basketball", Dallas Mavericks vs Phoenix Suns - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg" group-title="Basketball", Dallas Mavericks vs Phoenix Suns - SD STREAM
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="Basketball", Los Angeles Clippers vs Memphis Grizzlies - NBA GRIZZLIES AQ
-https://digitalstream.nba.com/s/q/iq__2FtzfnPKvqSkFV66tfXHL4Qduhzf/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="Basketball", Los Angeles Clippers vs Memphis Grizzlies - NBA CLIPPERS AQ
-https://digitalstream.nba.com/s/q/iq__2YB6sT4ZLLj4hzWwCd7fEWJXj1Zg/rep/playout/default/hls-clear/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg" group-title="Basketball", Los Angeles Clippers vs Memphis Grizzlies - SD STREAM
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8
-
-#GROUP:Hockey
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Columbus%20Blue%20Jackets.jpg" group-title="Hockey", Washington Capitals vs Columbus Blue Jackets - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Kings%20vs%20Utah%20Mammoth.jpg" group-title="Hockey", Los Angeles Kings vs Utah Mammoth - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg" group-title="Hockey", Calgary Flames vs Vancouver Canucks - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg" group-title="Hockey", San Jose Sharks vs Vegas Golden Knights - SM IPTV Live
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8
+#GROUP:Football
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="Football", Modena vs Palermo - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel13.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="Football", Heart of Midlothian vs Hibernian - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel9.flv
 
 
 ==================================================
