@@ -1,14 +1,16 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-27T15:54:26.925902 UTC
+# Generated on 2026-12-27T20:25:36.086221 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
 #GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="Football", Modena vs Palermo - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel13.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="Football", Heart of Midlothian vs Hibernian - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel9.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sampdoria%20vs%20Hellas%20Verona.jpg" group-title="Football", Sampdoria vs Hellas Verona - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic - AQ
+https://streams.thefoxhole.app/live/198994/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
 
 
 ==================================================
