@@ -1,20 +1,20 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-26T21:28:13.763076 UTC
+# Generated on 2026-12-27T01:13:53.923539 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20vs%20India%20Women.jpg" group-title="Cricket", South Africa Women vs India Women - A SPORTS - AQ
-https://live.msnetworks.net/a-sports/master.m3u8
-
-#GROUP:American football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Northwestern%20Wildcats%20vs%20Virginia%20Cavaliers.jpg" group-title="American football", Northwestern Wildcats vs Virginia Cavaliers - SM IPTV Live
-https://playztv.pages.dev/sss/index.m3u8
+#GROUP:Basketball
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20vs%20Portland%20Trail%20Blazers.jpg" group-title="Basketball", Washington Wizards vs Portland Trail Blazers - NBA WIZERDS AQ
+https://digitalstream.nba.com/s/q/iq__2RrMEQwWWjkMpH2iA3Uew4sYMTAm/rep/playout/default/hls-clear/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Atlanta%20Hawks%20vs%20Charlotte%20Hornets.jpg" group-title="Basketball", Atlanta Hawks vs Charlotte Hornets - FHD STREAM
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8
 
 #GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hull%20City%20vs%20Liverpool%20FC.jpg" group-title="Football", Hull City vs Liverpool FC - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - BeIN Arabic
+https://20iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20vs%20Manchester%20City.jpg" group-title="Football", Newcastle United vs Manchester City - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
 
 
 ==================================================
