@@ -1,16 +1,20 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-28T07:47:59.609451 UTC
+# Generated on 2026-12-28T18:40:03.043296 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sampdoria%20vs%20Hellas%20Verona.jpg" group-title="Football", Sampdoria vs Hellas Verona - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel4.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic - AQ
-https://streams.thefoxhole.app/live/198994/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Arsenal.jpg" group-title="Football", Crystal Palace vs Arsenal - BeIN Arabic HD
-https://cdn.ylpkooralive.online/live1/master.m3u8
+#GROUP:Cricket
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - A SPORTS HD
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 
 ==================================================
