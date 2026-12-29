@@ -1,20 +1,18 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-28T18:40:03.043296 UTC
+# Generated on 2026-12-29T02:12:33.198296 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Cricket
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20vs%20England.jpg" group-title="Cricket", South Africa vs England - A SPORTS HD
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brisbane%20Heat%20vs%20Adelaide%20Strikers.jpg" group-title="Cricket", Brisbane Heat vs Adelaide Strikers - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#GROUP:Football
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gil%20Vicente%20vs%20FC%20Arouca.jpg" group-title="Football", Gil Vicente vs FC Arouca - HD SERVER
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Porto%20vs%20CD%20Nacional.jpg" group-title="Football", FC Porto vs CD Nacional - HD SERVER
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
+
+#GROUP:Hockey
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Vegas%20Golden%20Knights.jpg" group-title="Hockey", Minnesota Wild vs Vegas Golden Knights - SPORTCAT - AQ
+https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8
 
 
 ==================================================
