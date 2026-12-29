@@ -1,18 +1,18 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-29T02:12:33.198296 UTC
+# Generated on 2026-12-29T10:30:35.230191 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gil%20Vicente%20vs%20FC%20Arouca.jpg" group-title="Football", Gil Vicente vs FC Arouca - HD SERVER
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Porto%20vs%20CD%20Nacional.jpg" group-title="Football", FC Porto vs CD Nacional - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel4.flv
-
 #GROUP:Hockey
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Vegas%20Golden%20Knights.jpg" group-title="Hockey", Minnesota Wild vs Vegas Golden Knights - SPORTCAT - AQ
-https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20Canucks%20vs%20Los%20Angeles%20Kings.jpg" group-title="Hockey", Vancouver Canucks vs Los Angeles Kings - AQ
+https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8
+
+#GROUP:Cricket
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg" group-title="Cricket", D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD
+http://103.209.196.22:84/feed1001/index.m3u8
 
 
 ==================================================
