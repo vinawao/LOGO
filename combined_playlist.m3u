@@ -1,12 +1,18 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2026-12-30T15:49:41.434931 UTC
+# Generated on 2026-12-30T21:50:52.794647 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
 #GROUP:Football
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Middlesbrough%20vs%20Bolton%20Wanderers.jpg" group-title="Football", Middlesbrough vs Bolton Wanderers - HD SERVER
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798570212-0-0-b38a000dfad2be4866ac012f58bf2cac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Football", Aston Villa vs Liverpool - PSN SPORTS HD
+https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="Football", Estoril vs Alverca - HD SERVER
+https://play.lacrima2000.com/live/2c6a21117ada0cd9.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fulham%20vs%20Arsenal.jpg" group-title="Football", Fulham vs Arsenal - beIN SPORTS 1 AR
+https://cp11.adabmedia.com/hls2/bein1.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Dundee.jpg" group-title="Football", Rangers vs Dundee - HD SERVER
+https://play.lacrima2000.com/live/a45559c72e61e031.m3u8
 
 
 ==================================================
