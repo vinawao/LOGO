@@ -169,6 +169,51 @@ http://185.249.173.133:3333/play/a0c0/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
 http://185.249.173.133:3333/play/a03j/index.m3u8
 
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",MMA-TV
+http://tv.ttk.mx:9196
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Viasat Sport
+http://tv.ttk.mx:9187
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ HD
+http://tv.ttk.mx:9094
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч ТВ
+http://tv.ttk.mx:9002
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч Премьер
+http://tv.ttk.mx:10000
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Арена
+http://tv.ttk.mx:9153
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Страна
+http://tv.ttk.mx:9154
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Игра
+http://tv.ttk.mx:9152
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! БОЕЦ
+http://tv.ttk.mx:9107
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! футбол 1
+http://tv.ttk.mx:9108
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Футбол 3
+http://tv.ttk.mx:9112
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Футбол
+http://tv.ttk.mx:9065
+
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 1 HD
 http://213.91.179.28:8000/play/a0as
 
@@ -315,6 +360,42 @@ https://live.uspeh.my/8465/video.m3u8?token=CnzFfhGywnYLtwQr
 
 #EXTINF:-1 CUID="116" number="2" tvg-id="859" tvg-name="859" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%209%20HD.png" group-title="Спорт",BOX SportCast Live 9 HD
 https://live.uspeh.my/8466/video.m3u8?token=CnzFfhGywnYLtwQr
+
+#EXTINF:-1 group-title="Antenna TV", Eurosport 1
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Eurosport 2
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 1
+https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
+https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports
+https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Okko Эфир
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
+https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 1 HD
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 2 HD
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 3 HD
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Арена
+https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
+
+#EXTINF:-1 group-title="Antenna TV", Матч! Планета
+https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
 
 #EXTINF:-1 group-title="SMAYL",FAST SPORT HD
 http://91.205.196.18:8000/play/a02t
