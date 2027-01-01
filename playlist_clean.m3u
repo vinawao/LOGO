@@ -367,9 +367,6 @@ https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
 #EXTINF:-1 group-title="Antenna TV", Eurosport 2
 https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
 
-#EXTINF:-1 group-title="Antenna TV", Setanta Sports 1
-https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
-
 #EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
 https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
 
@@ -381,21 +378,6 @@ https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
 
 #EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
 https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
-
-#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 1 HD
-https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
-
-#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 2 HD
-https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
-
-#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 3 HD
-https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
-
-#EXTINF:-1 group-title="Antenna TV", Матч! Арена
-https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
-
-#EXTINF:-1 group-title="Antenna TV", Матч! Планета
-https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
 
 #EXTINF:-1 group-title="SMAYL",FAST SPORT HD
 http://91.205.196.18:8000/play/a02t
