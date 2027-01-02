@@ -1,24 +1,18 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Generated on 2027-01-02T03:07:08.945522 UTC
+# Generated on 2027-01-02T11:08:04.179642 UTC
 
 #PLAYLIST:x Sports_data
 #EXTGRP:x Sports_data
 
-#GROUP:Hockey
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nashville%20Predators%20Vs%20Florida%20Panthers.jpg" group-title="Hockey", Nashville Predators Vs Florida Panthers - SPORTSCAST
-https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20Vs%20Boston%20Bruins.jpg" group-title="Hockey", Chicago Blackhawks Vs Boston Bruins - SPORTSCAST
-https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20Vs%20Philadelphia%20Flyers.jpg" group-title="Hockey", San Jose Sharks Vs Philadelphia Flyers - SPORTSCAST
-https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Anaheim%20Ducks%20Vs%20New%20Jersey%20Devils.jpg" group-title="Hockey", Anaheim Ducks Vs New Jersey Devils - SPORTSCAST
-https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8
+#GROUP:Boxing
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg" group-title="Boxing", WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - 5Sport PLUS
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg" group-title="Boxing", WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - WWE LIVE FHD 3
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8
 
 #GROUP:Basketball
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20Vs%20San%20Antonio%20Spurs.jpg" group-title="Basketball", Washington Wizards Vs San Antonio Spurs - SPORTSCAST
-https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Wizards%20Vs%20San%20Antonio%20Spurs.jpg" group-title="Basketball", Washington Wizards Vs San Antonio Spurs - 5Sport FHD
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20Vs%20Boston%20Celtics.jpg" group-title="Basketball", Utah Jazz Vs Boston Celtics - SPORTSCAST
+https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8
 
 
 ==================================================
